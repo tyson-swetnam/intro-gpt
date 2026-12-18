@@ -2929,6 +2929,13 @@ For certain use cases, you may want to run Claude Code in an isolated sandbox en
 - Collaborative coding
 - [Learn more](https://replit.com){target=_blank}
 
+**RunCode**
+- Cloud workspace with VS Code in the browser, or your own editor over SSH
+- Works with GitHub, GitLab and Bitbucket
+- Claude Code and Codex run inside the workspace
+- Billed by the second from $0.03 an hour; no free plan
+- [Learn more](https://runcode.io/docs/coding-agents){target=_blank}
+
 ### 9.3 Quick Docker Setup Example
 
 Here's a basic Docker setup for Claude Code development:
